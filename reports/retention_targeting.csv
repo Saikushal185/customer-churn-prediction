@@ -1,0 +1,4 @@
+strategy,net_value
+Target top 140 by expected value,24429.0
+Target 140 at random (avg of 20),2739.0
+Uplift from smart targeting,21690.0

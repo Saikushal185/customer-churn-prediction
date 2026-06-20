@@ -46,3 +46,7 @@ python src/main.py
 - Fiber-optic internet customers churn far more than DSL customers.
 - Electronic-check payers are the highest-risk payment segment.
 - Low tenure and high monthly charges are the strongest numeric churn signals.
+
+## Recent upgrades
+- **Probability calibration**: isotonic recalibration + reliability curve; Brier improves 0.158 -> 0.136 (`reports/calibration.csv`, `reports/plots/calibration_curve.png`).
+- **Expected-value targeting**: ranks customers by churn-probability x customer value; targeting the top decile beats random by ~$21.7k net (`reports/retention_targeting.csv`) with a campaign profit curve.
